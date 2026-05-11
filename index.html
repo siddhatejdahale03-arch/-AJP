@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Servlet Application</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+        }
+        h1 {
+            color: #667eea;
+            text-align: center;
+            margin-top: 0;
+        }
+        .welcome-box {
+            background-color: #f0f7ff;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+            border-left: 4px solid #667eea;
+        }
+        .button-group {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        a {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        a:hover {
+            background-color: #764ba2;
+        }
+        .info {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.8;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 My Servlet Application</h1>
+        
+        <div class="welcome-box">
+            <h2 style="margin-top: 0; color: #667eea;">Welcome!</h2>
+            <p>This is a simple servlet application demonstrating Java Servlet functionality.</p>
+        </div>
+        
+        <div class="info">
+            <p><strong>Features:</strong></p>
+            <ul>
+                <li>Handles HTTP GET requests</li>
+                <li>Handles HTTP POST requests</li>
+                <li>Display request information</li>
+                <li>HTML form submission</li>
+                <li>Security (HTML escaping)</li>
+            </ul>
+        </div>
+        
+        <div class="button-group">
+            <a href="simple">Access Servlet</a>
+            <a href="simple?name=User">With Parameter</a>
+        </div>
+        
+        <div class="info" style="background-color: #f5f5f5; padding: 15px; border-radius: 5px;">
+            <p><strong>How to use:</strong></p>
+            <p>Click on "Access Servlet" to interact with the servlet application. You can enter your name and submit the form to see how GET and POST requests are handled.</p>
+        </div>
+    </div>
+</body>
+</html>
