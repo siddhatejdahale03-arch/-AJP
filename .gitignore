@@ -1,0 +1,37 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build
+target/
+build/
+*.class
+*.jar
+*.war
+
+# Maven
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Node (if needed)
+node_modules/
+npm-debug.log
+
+# Python (if needed)
+__pycache__/
+*.pyc
+
+# Temporary files
+.tmp/
+temp/
